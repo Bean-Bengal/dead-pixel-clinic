@@ -42,6 +42,7 @@ You're a tiny cat repairing broken screens before the backlight dies: poke dead 
 - [ ] Pinned-up wall in the log where failed screens stay too, because I keep the bad ones.
 
 ## Versions
+- **v2** Added stuck pixels: tap them to flash red, green, blue, white; after white they free up. Dead ones stay black and wake on one click. Added a hint (press H or th
 - **v1** Built the playable core: canvas grid, dead pixels to click awake, backlight timer, three screens, score, win/lose, saved best. Tidied the cursor into a small cr
 
 ---
